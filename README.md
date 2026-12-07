@@ -78,7 +78,7 @@ The dashboard was verified with a **Last 7 days** time range, including historic
 
 - `docs/` — architecture, incident notes and operational runbook
 - `evidence/` — selected, reviewed screenshots
-- `dashboards/` — exported Grafana dashboard JSON (to be added after export)
+- `dashboards/` — [exported SOC Operations Center Grafana dashboard JSON](dashboards/SOC-Operations-Center.json)
 - `config-examples/` — sanitized configuration examples only
 
 ## Security notes
@@ -110,3 +110,6 @@ Built as a practical cybersecurity portfolio project to demonstrate foundational
 ## Project report
 
 [View the SOC Operations Center technical report](docs/SOC%20Operations%20Center%20Report.pdf)
+
+
+> **Import note:** This dashboard was exported from Grafana 13.3.2. When importing into another Grafana instance, select or map the Wazuh OpenSearch data source used by the panels.
