@@ -106,3 +106,7 @@ The dashboard was verified with a **Last 7 days** time range, including historic
 ## Author
 
 Built as a practical cybersecurity portfolio project to demonstrate foundational SIEM deployment, endpoint telemetry, alert investigation, file integrity monitoring and security dashboarding.
+
+## Project report
+
+[View the SOC Operations Center technical report](docs/SOC%20Operations%20Center%20Report.pdf)
